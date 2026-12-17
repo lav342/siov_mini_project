@@ -1,0 +1,4 @@
+run_id,timestamp,cluster_id,ch_id,vehicle_id,direct_trust,indirect_trust,combined_trust,temporal_trust,message_consistency,comm_reliability,behavioural_consistency,trust_category,rec_credibility,rec_deviation
+exp01_normal_traffic,9.127,CL_5,5,7,1.000,1.000,1.000,0.800,1.000,1.000,1.000,Highly Trusted,1.000,0.000
+exp01_normal_traffic,10.127,CL_5,5,7,1.000,1.000,1.000,0.840,1.000,1.000,1.000,Highly Trusted,1.000,0.000
+exp01_normal_traffic,11.127,CL_5,5,7,1.000,1.000,1.000,0.872,1.000,1.000,1.000,Highly Trusted,1.000,0.000

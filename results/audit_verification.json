@@ -1,0 +1,52 @@
+{
+  "exp01_normal_traffic": {
+    "valid": true,
+    "records": 5432,
+    "message": "Verified 5432 SHA-256 hash-chained audit records"
+  },
+  "exp02_dynamic_clustering": {
+    "valid": true,
+    "records": 5580,
+    "message": "Verified 5580 SHA-256 hash-chained audit records"
+  },
+  "exp03_pothole_event": {
+    "valid": true,
+    "records": 5131,
+    "message": "Verified 5131 SHA-256 hash-chained audit records"
+  },
+  "exp04_accident_event": {
+    "valid": true,
+    "records": 5372,
+    "message": "Verified 5372 SHA-256 hash-chained audit records"
+  },
+  "exp05_false_speed_attack": {
+    "valid": true,
+    "records": 5776,
+    "message": "Verified 5776 SHA-256 hash-chained audit records"
+  },
+  "exp06_on_off_attack": {
+    "valid": true,
+    "records": 5673,
+    "message": "Verified 5673 SHA-256 hash-chained audit records"
+  },
+  "exp07_false_event_attack": {
+    "valid": true,
+    "records": 5986,
+    "message": "Verified 5986 SHA-256 hash-chained audit records"
+  },
+  "exp08_combined_scenario": {
+    "valid": true,
+    "records": 5611,
+    "message": "Verified 5611 SHA-256 hash-chained audit records"
+  },
+  "exp09_ch_failure": {
+    "valid": true,
+    "records": 5519,
+    "message": "Verified 5519 SHA-256 hash-chained audit records"
+  },
+  "exp10_trust_ml_benchmark": {
+    "valid": true,
+    "records": 5339,
+    "message": "Verified 5339 SHA-256 hash-chained audit records"
+  }
+}

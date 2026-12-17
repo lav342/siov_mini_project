@@ -1,0 +1,16 @@
+run_id,route_seed,loaded,inserted,collisions,teleports,tx_messages,rx_messages,mean_delay_ms,verified_events,rejected_events,attack_records,mean_trust,audit_valid
+exp11_v2_normal_traffic,42,60,60,0,0,23771,95198,0.1004,0,0,0,0.9378,True
+exp12_v2_false_speed,42,60,60,0,0,24010,95837,0.0958,0,0,630,0.89,True
+exp13_v2_on_off,42,60,60,0,0,23812,95219,0.0918,0,0,280,0.9146,True
+exp14_v2_false_traffic_rec,42,60,60,0,0,23972,95433,0.1029,0,0,513,0.9332,True
+exp15_v2_false_event,42,60,60,0,0,23944,94375,0.1042,0,31,97,0.9286,True
+exp16_v2_combined,42,60,60,0,0,23565,127822,0.0761,5,19,293,0.9333,True
+exp17_s101_normal,101,60,60,1,1,23385,116458,0.0798,0,0,0,0.9459,True
+exp18_s101_combined,101,60,60,1,1,23760,130728,0.0822,7,16,351,0.8969,True
+exp19_s101_false_rec,101,60,60,1,1,23858,114371,0.0926,0,0,477,0.9305,True
+exp20_s203_normal,203,60,60,0,0,23388,96791,0.0969,0,0,0,0.9363,True
+exp21_s203_combined,203,60,60,0,0,24524,127195,0.0907,8,10,326,0.9405,True
+exp22_s203_false_rec,203,60,60,0,0,23994,98775,0.0996,0,0,459,0.9276,True
+exp23_s303_normal,303,60,60,0,0,23476,109034,0.0877,0,0,0,0.9415,True
+exp24_s303_combined,303,60,60,0,0,24293,141604,0.0798,7,25,387,0.9379,True
+exp25_s303_false_rec,303,60,60,0,0,23172,110876,0.0813,0,0,332,0.9378,True

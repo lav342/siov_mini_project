@@ -1,0 +1,1 @@
+run_id,timestamp,event_id,event_type,road_edge,pos_x,pos_y,sumo_x,sumo_y,severity,reporter_id,cluster_id,state,corroborating_count,unique_reporters,expiry_time,evidence_summary

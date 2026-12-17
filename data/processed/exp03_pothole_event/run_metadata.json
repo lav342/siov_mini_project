@@ -1,0 +1,46 @@
+{
+  "run_id": "exp03_pothole_event",
+  "sumo": {
+    "run_id": "exp03_pothole_event",
+    "loaded": 60,
+    "inserted": 60,
+    "running_at_end": 47,
+    "waiting_at_end": 0,
+    "ended_arrived": 13,
+    "collisions": 0,
+    "teleports": 0,
+    "mean_speed_end": 13.32,
+    "mean_travel_time": 153.49,
+    "peak_running": 60,
+    "fcd_records": 9909,
+    "unique_fcd_vehicles": 60
+  },
+  "omnet_mac": {
+    "sent_packets": 23389,
+    "snir_lost_packets": 65048,
+    "rxtx_lost_packets": 407,
+    "total_lost_packets": 65455,
+    "dropped_in_mac": 0,
+    "generated_wsms": 23389,
+    "received_wsms": 293827,
+    "mac_loss_rate": 0.1822
+  },
+  "vehicle_id_consistency": {
+    "fcd_unique_ids": 60,
+    "omnet_unique_ids": 60,
+    "exact_overlap": 60,
+    "is_consistent": true
+  },
+  "counts": {
+    "telemetry_rows": 9856,
+    "message_rows": 156345,
+    "tx_messages": 23388,
+    "rx_messages": 132955,
+    "cluster_snapshots": 2527,
+    "unique_clusters": 52,
+    "elections": 263,
+    "trust_records": 4774,
+    "events": 10,
+    "attacks": 0
+  }
+}

@@ -1,0 +1,9 @@
+run_id,timestamp,cluster_id,old_ch_id,new_ch_id,reason,candidate_score,old_ch_score,neighbour_score,link_quality,mobility_stability,trust_score
+exp01_normal_traffic,3.139,CL_0,,0,INITIAL_FORMATION,0.659,0.000,0.100,1.000,0.915,0.750
+exp01_normal_traffic,4.170,CL_1,,1,INITIAL_FORMATION,0.535,0.000,0.100,0.500,0.922,0.750
+exp01_normal_traffic,5.087,CL_2,,2,INITIAL_FORMATION,0.507,0.000,0.000,0.500,0.926,0.750
+exp01_normal_traffic,6.172,CL_3,,3,INITIAL_FORMATION,0.504,0.000,0.000,0.500,0.917,0.750
+exp01_normal_traffic,7.153,CL_4,,4,INITIAL_FORMATION,0.504,0.000,0.000,0.500,0.915,0.750
+exp01_normal_traffic,8.127,CL_5,,5,INITIAL_FORMATION,0.505,0.000,0.000,0.500,0.919,0.750
+exp01_normal_traffic,9.201,CL_6,,6,INITIAL_FORMATION,0.506,0.000,0.000,0.500,0.922,0.750
+exp01_normal_traffic,11.065,CL_8,,8,INITIAL_FORMATION,0.506,0.000,0.000,0.500,0.923,0.750

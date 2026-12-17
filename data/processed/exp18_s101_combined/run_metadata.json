@@ -1,0 +1,46 @@
+{
+  "run_id": "exp18_s101_combined",
+  "sumo": {
+    "run_id": "exp18_s101_combined",
+    "loaded": 60,
+    "inserted": 60,
+    "running_at_end": 53,
+    "waiting_at_end": 0,
+    "ended_arrived": 7,
+    "collisions": 1,
+    "teleports": 1,
+    "mean_speed_end": 13.1,
+    "mean_travel_time": 131.16,
+    "peak_running": 60,
+    "fcd_records": 9912,
+    "unique_fcd_vehicles": 60
+  },
+  "omnet_mac": {
+    "sent_packets": 23761,
+    "snir_lost_packets": 73768,
+    "rxtx_lost_packets": 500,
+    "total_lost_packets": 74268,
+    "dropped_in_mac": 0,
+    "generated_wsms": 23761,
+    "received_wsms": 287200,
+    "mac_loss_rate": 0.2055
+  },
+  "vehicle_id_consistency": {
+    "fcd_unique_ids": 60,
+    "omnet_unique_ids": 60,
+    "exact_overlap": 60,
+    "is_consistent": true
+  },
+  "counts": {
+    "telemetry_rows": 9857,
+    "message_rows": 154491,
+    "tx_messages": 23760,
+    "rx_messages": 130728,
+    "cluster_snapshots": 2231,
+    "unique_clusters": 51,
+    "elections": 268,
+    "trust_records": 5283,
+    "events": 45,
+    "attacks": 351
+  }
+}

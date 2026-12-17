@@ -1,0 +1,52 @@
+OMNeT++ Discrete Event Simulation  (C) 1992-2025 Andras Varga, OpenSim Ltd.
+Version: 6.3.0, build: 251110-bb3d6a4731, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from /home/opp_env/vanet-workspace/veins-5.3.1/src/veins:  44
+Loading NED files from /c/Users/dalav/siov-research/simulation/src:  4
+Loading NED files from /c/Users/dalav/siov-research/simulation/scenarios/erlangen:  1
+
+Preparing for running configuration exp17_s101_normal, run #0...
+Assigned runID=exp17_s101_normal-0-20261208-08:59:53-7238
+Setting up network "SIOVErlangenScenario"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 3e-05s (0m 00s)  0% completed  (0% total)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 16   present: 16   in FES: 3
+** Event #186368   t=46.122846612012   Elapsed: 5.01758s (0m 05s)  23% completed  (23% total)
+     Speed:     ev/sec=37143.3   simsec/sec=9.19228   ev/simsec=4040.71
+     Messages:  created: 117528   present: 847   in FES: 94
+** Event #666112   t=71.050766996726   Elapsed: 10.0398s (0m 10s)  35% completed  (35% total)
+     Speed:     ev/sec=95523.5   simsec/sec=4.96348   ev/simsec=19245.2
+     Messages:  created: 412443   present: 1070   in FES: 94
+** Event #1214208   t=92.111840478395   Elapsed: 15.0407s (0m 15s)  46% completed  (46% total)
+     Speed:     ev/sec=109601   simsec/sec=4.21153   ev/simsec=26024.1
+     Messages:  created: 774656   present: 1105   in FES: 122
+** Event #1777664   t=110.089776546292   Elapsed: 20.0422s (0m 20s)  55% completed  (55% total)
+     Speed:     ev/sec=112656   simsec/sec=3.59445   ev/simsec=31341.5
+     Messages:  created: 1176645   present: 1050   in FES: 106
+** Event #2377984   t=128.154604297436   Elapsed: 25.0603s (0m 25s)  64% completed  (64% total)
+     Speed:     ev/sec=119631   simsec/sec=3.59995   ev/simsec=33231.4
+     Messages:  created: 1622595   present: 1063   in FES: 118
+** Event #2935296   t=145.154598934631   Elapsed: 30.0608s (0m 30s)  72% completed  (72% total)
+     Speed:     ev/sec=111451   simsec/sec=3.39964   ev/simsec=32783.1
+     Messages:  created: 2034717   present: 1027   in FES: 114
+** Event #3508992   t=167.187313102192   Elapsed: 35.0647s (0m 35s)  83% completed  (83% total)
+     Speed:     ev/sec=114652   simsec/sec=4.40319   ev/simsec=26038.4
+     Messages:  created: 2440325   present: 973   in FES: 109
+** Event #3870720   t=189.050834617588   Elapsed: 40.0905s (0m 40s)  94% completed  (94% total)
+     Speed:     ev/sec=71973.7   simsec/sec=4.35022   ev/simsec=16544.8
+     Messages:  created: 2681197   present: 846   in FES: 94
+** Event #4014107   t=200   Elapsed: 41.6225s (0m 41s)  100% completed  (100% total)
+     Speed:     ev/sec=93593.6   simsec/sec=7.14694   ev/simsec=13095.6
+     Messages:  created: 2775847   present: 713   in FES: 42
+
+<!> Simulation time limit reached -- at t=200s, event #4014107
+
+Calling finish() at end of Run #0...
+
+End.

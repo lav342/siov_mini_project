@@ -1,0 +1,264 @@
+{
+  "split_info": {
+    "train_rows": 87119,
+    "val_rows": 30420,
+    "test_rows": 28161,
+    "train_vehicles": 36,
+    "val_vehicles": 12,
+    "test_vehicles": 12,
+    "vehicle_overlap": 0,
+    "train_malicious": 4205,
+    "val_malicious": 1548,
+    "test_malicious": 1069
+  },
+  "hyperparameters_and_fusion": {
+    "validation_criterion": "Maximize Validation F1 subject to Validation FPR <= 0.015",
+    "A_Trust_Only": {
+      "tau_trust_deficit": 0.23
+    },
+    "D_Calibrated_RF_Trust": {
+      "w_ml": 0.95,
+      "tau": 0.31,
+      "val_f1": 0.7798
+    },
+    "E_Calibrated_LR_Trust": {
+      "w_ml": 0.85,
+      "tau": 0.09,
+      "val_f1": 0.7386
+    },
+    "F_Validation_Tuned_Fusion": {
+      "w_rf": 0.7,
+      "w_lr": 0.15,
+      "w_tr": 0.15,
+      "w_rc": 0.0,
+      "tau": 0.31,
+      "val_f1": 0.7712
+    }
+  },
+  "methods": {
+    "A_Trust_Only": {
+      "accuracy": 0.9657,
+      "precision": 0.6656,
+      "recall": 0.1955,
+      "f1_score": 0.3022,
+      "f1_ci95_low": 0.1576,
+      "f1_ci95_high": 0.4309,
+      "false_positive_rate": 0.0039,
+      "roc_auc": 0.6867,
+      "pr_auc": 0.206,
+      "detection_latency_s": 34.75,
+      "confusion_matrix": [
+        [
+          26987,
+          105
+        ],
+        [
+          860,
+          209
+        ]
+      ],
+      "tn": 26987,
+      "fp": 105,
+      "fn": 860,
+      "tp": 209
+    },
+    "B_LR_ML_Only": {
+      "accuracy": 0.9773,
+      "precision": 0.9072,
+      "recall": 0.4481,
+      "f1_score": 0.5999,
+      "f1_ci95_low": 0.2965,
+      "f1_ci95_high": 0.8009,
+      "false_positive_rate": 0.0018,
+      "roc_auc": 0.8524,
+      "pr_auc": 0.6402,
+      "detection_latency_s": 19.0,
+      "confusion_matrix": [
+        [
+          27043,
+          49
+        ],
+        [
+          590,
+          479
+        ]
+      ],
+      "tn": 27043,
+      "fp": 49,
+      "fn": 590,
+      "tp": 479
+    },
+    "B2_Logistic_Regression_Full": {
+      "accuracy": 0.9772,
+      "precision": 0.8538,
+      "recall": 0.4808,
+      "f1_score": 0.6152,
+      "f1_ci95_low": 0.343,
+      "f1_ci95_high": 0.7974,
+      "false_positive_rate": 0.0032,
+      "roc_auc": 0.8873,
+      "pr_auc": 0.6361,
+      "detection_latency_s": 20.375,
+      "confusion_matrix": [
+        [
+          27004,
+          88
+        ],
+        [
+          555,
+          514
+        ]
+      ],
+      "tn": 27004,
+      "fp": 88,
+      "fn": 555,
+      "tp": 514
+    },
+    "C_Random_Forest_Base": {
+      "accuracy": 0.9801,
+      "precision": 0.9653,
+      "recall": 0.4949,
+      "f1_score": 0.6543,
+      "f1_ci95_low": 0.4294,
+      "f1_ci95_high": 0.8236,
+      "false_positive_rate": 0.0007,
+      "roc_auc": 0.8759,
+      "pr_auc": 0.66,
+      "detection_latency_s": 19.625,
+      "confusion_matrix": [
+        [
+          27073,
+          19
+        ],
+        [
+          540,
+          529
+        ]
+      ],
+      "tn": 27073,
+      "fp": 19,
+      "fn": 540,
+      "tp": 529
+    },
+    "Original_OR_Fusion": {
+      "accuracy": 0.9691,
+      "precision": 0.5973,
+      "recall": 0.5716,
+      "f1_score": 0.5841,
+      "f1_ci95_low": 0.4088,
+      "f1_ci95_high": 0.731,
+      "false_positive_rate": 0.0152,
+      "roc_auc": 0.8568,
+      "pr_auc": 0.5443,
+      "detection_latency_s": 19.222,
+      "confusion_matrix": [
+        [
+          26680,
+          412
+        ],
+        [
+          458,
+          611
+        ]
+      ],
+      "tn": 26680,
+      "fp": 412,
+      "fn": 458,
+      "tp": 611
+    },
+    "D_Calibrated_RF_Trust_Fusion": {
+      "accuracy": 0.9791,
+      "precision": 0.8136,
+      "recall": 0.5837,
+      "f1_score": 0.6797,
+      "f1_ci95_low": 0.4959,
+      "f1_ci95_high": 0.8102,
+      "false_positive_rate": 0.0053,
+      "roc_auc": 0.8912,
+      "pr_auc": 0.6499,
+      "detection_latency_s": 18.0,
+      "confusion_matrix": [
+        [
+          26949,
+          143
+        ],
+        [
+          445,
+          624
+        ]
+      ],
+      "tn": 26949,
+      "fp": 143,
+      "fn": 445,
+      "tp": 624
+    },
+    "E_Calibrated_LR_Trust_Fusion": {
+      "accuracy": 0.97,
+      "precision": 0.5965,
+      "recall": 0.6445,
+      "f1_score": 0.6196,
+      "f1_ci95_low": 0.4527,
+      "f1_ci95_high": 0.7742,
+      "false_positive_rate": 0.0172,
+      "roc_auc": 0.89,
+      "pr_auc": 0.6245,
+      "detection_latency_s": 17.875,
+      "confusion_matrix": [
+        [
+          26626,
+          466
+        ],
+        [
+          380,
+          689
+        ]
+      ],
+      "tn": 26626,
+      "fp": 466,
+      "fn": 380,
+      "tp": 689
+    },
+    "F_Validation_Tuned_Fusion": {
+      "accuracy": 0.9791,
+      "precision": 0.8202,
+      "recall": 0.5762,
+      "f1_score": 0.6769,
+      "f1_ci95_low": 0.4907,
+      "f1_ci95_high": 0.8094,
+      "false_positive_rate": 0.005,
+      "roc_auc": 0.8953,
+      "pr_auc": 0.6749,
+      "detection_latency_s": 18.0,
+      "confusion_matrix": [
+        [
+          26957,
+          135
+        ],
+        [
+          453,
+          616
+        ]
+      ],
+      "tn": 26957,
+      "fp": 135,
+      "fn": 453,
+      "tp": 616
+    }
+  },
+  "feature_importance_rf_v2": {
+    "speed_deviation": 0.2055,
+    "rec_deviation": 0.1983,
+    "direct_trust": 0.1634,
+    "rec_credibility": 0.0921,
+    "indirect_trust": 0.0706,
+    "reported_speed": 0.0572,
+    "message_consistency": 0.0475,
+    "dynamic_trust": 0.0419,
+    "event_report_consistency": 0.0371,
+    "packet_delivery_ratio": 0.0356,
+    "actual_speed": 0.0325,
+    "comm_reliability": 0.01,
+    "message_frequency": 0.0057,
+    "behaviour_change": 0.0025
+  }
+}

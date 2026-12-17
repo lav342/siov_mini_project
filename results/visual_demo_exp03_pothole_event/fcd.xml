@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-08 16:01:08 by Eclipse SUMO GUI Version 1.22.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="erlangen.net.xml"/>
+        <route-files value="erlangen_60.rou.xml"/>
+        <additional-files value="erlangen.poly.xml"/>
+    </input>
+
+    <output>
+        <fcd-output value="/c/Users/dalav/siov-research/results/visual_demo_exp03_pothole_event/fcd.xml"/>
+        <fcd-output.geo value="false"/>
+        <summary-output value="/c/Users/dalav/siov-research/results/visual_demo_exp03_pothole_event/summary.xml"/>
+        <tripinfo-output value="/c/Users/dalav/siov-research/results/visual_demo_exp03_pothole_event/tripinfo.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="200"/>
+        <step-length value="0.1"/>
+    </time>
+
+    <report>
+        <xml-validation value="never"/>
+        <xml-validation.net value="never"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="38289"/>
+    </traci_server>
+
+    <random_number>
+        <random value="false"/>
+        <seed value="0"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<fcd-export xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/fcd_file.xsd">
+    <timestep time="0.00">
+        <vehicle id="0" x="644835.40" y="5493480.45" angle="199.16" type="DEFAULT_VEHTYPE" speed="0.00" pos="5.10" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="0.10">
+        <vehicle id="0" x="644835.39" y="5493480.43" angle="199.16" type="DEFAULT_VEHTYPE" speed="0.26" pos="5.13" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="0.20">
+        <vehicle id="0" x="644835.37" y="5493480.38" angle="199.16" type="DEFAULT_VEHTYPE" speed="0.51" pos="5.18" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="0.30">
+        <vehicle id="0" x="644835.35" y="5493480.31" angle="199.16" type="DEFAULT_VEHTYPE" speed="0.74" pos="5.25" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="0.40">
+        <vehicle id="0" x="644835.31" y="5493480.22" angle="199.16" type="DEFAULT_VEHTYPE" speed="0.99" pos="5.35" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="0.50">
+        <vehicle id="0" x="644835.27" y="5493480.10" angle="199.16" type="DEFAULT_VEHTYPE" speed="1.22" pos="5.47" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="0.60">
+        <vehicle id="0" x="644835.23" y="5493479.97" angle="199.16" type="DEFAULT_VEHTYPE" speed="1.41" pos="5.61" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="0.70">
+        <vehicle id="0" x="644835.17" y="5493479.82" angle="199.16" type="DEFAULT_VEHTYPE" speed="1.61" pos="5.77" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="0.80">
+        <vehicle id="0" x="644835.11" y="5493479.64" angle="199.16" type="DEFAULT_VEHTYPE" speed="1.82" pos="5.96" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="0.90">
+        <vehicle id="0" x="644835.05" y="5493479.46" angle="199.16" type="DEFAULT_VEHTYPE" speed="1.98" pos="6.15" lane="31241835#0_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.00">
+        <vehicle id="0" x="644834.98" y="5493479.25" angle="199.16" type="DEFAULT_VEHTYPE" speed="2.21" pos="6.38" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645328.92" y="5493274.80" angle="294.65" type="DEFAULT_VEHTYPE" speed="0.00" pos="5.10" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.10">
+        <vehicle id="0" x="644834.90" y="5493479.02" angle="199.16" type="DEFAULT_VEHTYPE" speed="2.40" pos="6.62" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645328.90" y="5493274.81" angle="294.65" type="DEFAULT_VEHTYPE" speed="0.25" pos="5.12" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.20">
+        <vehicle id="0" x="644834.81" y="5493478.77" angle="199.16" type="DEFAULT_VEHTYPE" speed="2.63" pos="6.88" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645328.86" y="5493274.83" angle="294.65" type="DEFAULT_VEHTYPE" speed="0.51" pos="5.18" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.30">
+        <vehicle id="0" x="644834.72" y="5493478.51" angle="199.16" type="DEFAULT_VEHTYPE" speed="2.82" pos="7.16" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645328.79" y="5493274.86" angle="294.65" type="DEFAULT_VEHTYPE" speed="0.75" pos="5.25" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.40">
+        <vehicle id="0" x="644834.62" y="5493478.22" angle="199.16" type="DEFAULT_VEHTYPE" speed="3.07" pos="7.47" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645328.70" y="5493274.90" angle="294.65" type="DEFAULT_VEHTYPE" speed="0.99" pos="5.35" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.50">
+        <vehicle id="0" x="644834.51" y="5493477.90" angle="199.16" type="DEFAULT_VEHTYPE" speed="3.32" pos="7.80" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645328.59" y="5493274.95" angle="294.65" type="DEFAULT_VEHTYPE" speed="1.22" pos="5.47" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.60">
+        <vehicle id="0" x="644834.39" y="5493477.57" angle="199.16" type="DEFAULT_VEHTYPE" speed="3.53" pos="8.15" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645328.45" y="5493275.01" angle="294.65" type="DEFAULT_VEHTYPE" speed="1.45" pos="5.62" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.70">
+        <vehicle id="0" x="644834.27" y="5493477.21" angle="199.16" type="DEFAULT_VEHTYPE" speed="3.75" pos="8.53" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645328.31" y="5493275.08" angle="294.65" type="DEFAULT_VEHTYPE" speed="1.63" pos="5.78" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.80">
+        <vehicle id="0" x="644834.14" y="5493476.84" angle="199.16" type="DEFAULT_VEHTYPE" speed="4.01" pos="8.93" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645328.14" y="5493275.16" angle="294.65" type="DEFAULT_VEHTYPE" speed="1.82" pos="5.96" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="1.90">
+        <vehicle id="0" x="644834.00" y="5493476.44" angle="199.16" type="DEFAULT_VEHTYPE" speed="4.20" pos="9.35" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645327.96" y="5493275.24" angle="294.65" type="DEFAULT_VEHTYPE" speed="2.00" pos="6.16" lane="-94344940#2_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.00">
+        <vehicle id="0" x="644833.86" y="5493476.02" angle="199.16" type="DEFAULT_VEHTYPE" speed="4.40" pos="9.79" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645327.76" y="5493275.33" angle="294.65" type="DEFAULT_VEHTYPE" speed="2.18" pos="6.38" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.71" y="5493044.36" angle="175.84" type="DEFAULT_VEHTYPE" speed="0.00" pos="5.10" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.10">
+        <vehicle id="0" x="644833.71" y="5493475.59" angle="199.16" type="DEFAULT_VEHTYPE" speed="4.57" pos="10.25" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645327.55" y="5493275.43" angle="294.65" type="DEFAULT_VEHTYPE" speed="2.34" pos="6.61" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.71" y="5493044.34" angle="175.84" type="DEFAULT_VEHTYPE" speed="0.25" pos="5.13" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.20">
+        <vehicle id="0" x="644833.55" y="5493475.15" angle="199.16" type="DEFAULT_VEHTYPE" speed="4.72" pos="10.72" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645327.32" y="5493275.54" angle="294.65" type="DEFAULT_VEHTYPE" speed="2.55" pos="6.87" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.72" y="5493044.29" angle="175.84" type="DEFAULT_VEHTYPE" speed="0.51" pos="5.18" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.30">
+        <vehicle id="0" x="644833.39" y="5493474.69" angle="199.16" type="DEFAULT_VEHTYPE" speed="4.87" pos="11.20" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645327.06" y="5493275.65" angle="294.65" type="DEFAULT_VEHTYPE" speed="2.80" pos="7.15" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.72" y="5493044.21" angle="175.84" type="DEFAULT_VEHTYPE" speed="0.74" pos="5.25" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.40">
+        <vehicle id="0" x="644833.23" y="5493474.21" angle="199.16" type="DEFAULT_VEHTYPE" speed="5.09" pos="11.71" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645326.79" y="5493275.78" angle="294.65" type="DEFAULT_VEHTYPE" speed="3.00" pos="7.45" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.73" y="5493044.12" angle="175.84" type="DEFAULT_VEHTYPE" speed="0.96" pos="5.35" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.50">
+        <vehicle id="0" x="644833.05" y="5493473.71" angle="199.16" type="DEFAULT_VEHTYPE" speed="5.30" pos="12.24" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645326.50" y="5493275.91" angle="294.65" type="DEFAULT_VEHTYPE" speed="3.14" pos="7.76" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.74" y="5493044.00" angle="175.84" type="DEFAULT_VEHTYPE" speed="1.17" pos="5.46" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.60">
+        <vehicle id="0" x="644832.87" y="5493473.18" angle="199.16" type="DEFAULT_VEHTYPE" speed="5.51" pos="12.79" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645326.20" y="5493276.05" angle="294.65" type="DEFAULT_VEHTYPE" speed="3.36" pos="8.10" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.75" y="5493043.86" angle="175.84" type="DEFAULT_VEHTYPE" speed="1.40" pos="5.60" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.70">
+        <vehicle id="0" x="644832.68" y="5493472.64" angle="199.16" type="DEFAULT_VEHTYPE" speed="5.76" pos="13.37" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645325.87" y="5493276.20" angle="294.65" type="DEFAULT_VEHTYPE" speed="3.55" pos="8.46" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.76" y="5493043.70" angle="175.84" type="DEFAULT_VEHTYPE" speed="1.65" pos="5.77" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.80">
+        <vehicle id="0" x="644832.49" y="5493472.08" angle="199.16" type="DEFAULT_VEHTYPE" speed="5.93" pos="13.96" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645325.54" y="5493276.35" angle="294.65" type="DEFAULT_VEHTYPE" speed="3.71" pos="8.83" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.77" y="5493043.51" angle="175.84" type="DEFAULT_VEHTYPE" speed="1.84" pos="5.95" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="2.90">
+        <vehicle id="0" x="644832.29" y="5493471.50" angle="199.16" type="DEFAULT_VEHTYPE" speed="6.15" pos="14.58" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645325.18" y="5493276.51" angle="294.65" type="DEFAULT_VEHTYPE" speed="3.89" pos="9.21" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.79" y="5493043.31" angle="175.84" type="DEFAULT_VEHTYPE" speed="2.03" pos="6.16" lane="-126606716_0" slope="0.00"/>
+    </timestep>
+    <timestep time="3.00">
+        <vehicle id="0" x="644832.08" y="5493470.90" angle="199.16" type="DEFAULT_VEHTYPE" speed="6.33" pos="15.21" lane="31241835#0_0" slope="0.00"/>
+        <vehicle id="1" x="645324.82" y="5493276.68" angle="294.65" type="DEFAULT_VEHTYPE" speed="4.04" pos="9.62" lane="-94344940#2_0" slope="0.00"/>
+        <vehicle id="2" x="646879.80" y="5493043.09" angle="175.84" type="DEFAULT_VEHTYPE" speed="2.22" pos="6.38" lane="-126606716_0" slope="0.00"/>
+        <vehicle id="3" x="646987.27" y="5494106.36" angle="269.60" type="DEFAULT_VEHTYPE" speed="0.00" pos="5.10" lane="-37591481_0" slope="0.00"/>
+    </timestep>
+</fcd-export>

@@ -1,0 +1,526 @@
+file 28671 1796713789                                           
+version 3
+run exp05_false_speed_attack-0-20261208-07:09:22-5157
+attr configname exp05_false_speed_attack
+attr datetime 20261208-07:09:22
+attr datetimef 20261208-070922
+attr experiment exp05_false_speed_attack
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network SIOVErlangenScenario
+attr processid 5157
+attr repetition 0
+attr replication #0
+attr resultdir /c/Users/dalav/siov-research/results/runs/exp05_false_speed_attack
+attr runnumber 0
+attr seedset 46
+config *.coordinator.outputDir "\"/c/Users/dalav/siov-research/results/runs/exp05_false_speed_attack\""
+config *.manager.launchConfig "xmldoc(\"run_exp05_false_speed_attack.launchd.xml\")"
+config *.manager.port 9995
+config image-path /home/opp_env/vanet-workspace/veins-5.3.1/images
+config result-dir /c/Users/dalav/siov-research/results/runs/exp05_false_speed_attack
+config seed-set 46
+config *.coordinator.runId "\"exp05_false_speed_attack\""
+config *.coordinator.scenarioName "\"False Speed Reporting Attack\""
+config *.coordinator.outputDir "\"../../../results/runs/exp05_false_speed_attack\""
+config *.coordinator.randomSeed 46
+config *.coordinator.attackerSpec "\"5:FALSE_SPEED:35:160;14:FALSE_SPEED:45:175;27:FALSE_SPEED:40:165;38:FALSE_SPEED:55:180;49:FALSE_SPEED:60:185\""
+config cmdenv-express-mode true
+config cmdenv-autoflush true
+config cmdenv-status-frequency 5s
+config **.cmdenv-log-level warn
+config network SIOVErlangenScenario
+config debug-on-errors true
+config print-undisposed true
+config sim-time-limit 200s
+config seed-set 42
+config **.scalar-recording true
+config **.vector-recording false
+config output-scalar-file /c/Users/dalav/siov-research/results/runs/exp05_false_speed_attack/exp05_false_speed_attack-0.sca
+config *.playgroundSizeX 3200m
+config *.playgroundSizeY 3200m
+config *.playgroundSizeZ 50m
+config *.annotations.draw false
+config *.obstacles.obstacles "xmldoc(\"config.xml\", \"//AnalogueModel[@type='SimpleObstacleShadowing']/obstacles\")"
+config *.manager.updateInterval 1s
+config *.manager.host "\"localhost\""
+config *.manager.port 9999
+config *.manager.autoShutdown true
+config *.manager.launchConfig "xmldoc(\"erlangen_60.launchd.xml\")"
+config *.manager.trafficLightModuleType "\"org.car2x.veins.nodes.TrafficLight\""
+config *.rsu[0].mobility.x 1300
+config *.rsu[0].mobility.y 1500
+config *.rsu[0].mobility.z 5
+config *.rsu[*].applType "\"siov.simulation.SIOVRsuApp\""
+config *.rsu[*].appl.headerLength "80 bit"
+config *.rsu[*].appl.sendBeacons false
+config *.rsu[*].appl.dataOnSch false
+config *.rsu[*].appl.beaconInterval 1s
+config *.rsu[*].appl.beaconUserPriority 7
+config *.rsu[*].appl.dataUserPriority 5
+config *.rsu[*].nic.phy80211p.antennaOffsetZ "0 m"
+config *.connectionManager.sendDirect true
+config *.connectionManager.maxInterfDist 2600m
+config *.connectionManager.drawMaxIntfDist false
+config *.**.nic.mac1609_4.useServiceChannel false
+config *.**.nic.mac1609_4.txPower 20mW
+config *.**.nic.mac1609_4.bitrate 6Mbps
+config *.**.nic.phy80211p.minPowerLevel -110dBm
+config *.**.nic.phy80211p.useNoiseFloor true
+config *.**.nic.phy80211p.noiseFloor -98dBm
+config *.**.nic.phy80211p.decider "xmldoc(\"config.xml\")"
+config *.**.nic.phy80211p.analogueModels "xmldoc(\"config.xml\")"
+config *.**.nic.phy80211p.usePropagationDelay true
+config *.**.nic.phy80211p.antenna "xmldoc(\"antenna.xml\", \"/root/Antenna[@id='monopole']\")"
+config *.node[*].nic.phy80211p.antennaOffsetY "0 m"
+config *.node[*].nic.phy80211p.antennaOffsetZ "1.895 m"
+config *.node[*].applType "\"siov.simulation.SIOVVehicleApp\""
+config *.node[*].appl.headerLength "80 bit"
+config *.node[*].appl.sendBeacons false
+config *.node[*].appl.dataOnSch false
+config *.node[*].appl.beaconInterval 1s
+config *.node[*].appl.dataLengthBits "512 bit"
+config *.node[*].appl.tickInterval 1s
+config *.node[*].appl.commRange 400m
+config *.node[*].appl.neighborTimeout 3.5s
+config *.node[*].appl.maxClusterSize 12
+config *.node[*].appl.clusterHysteresis 0.15
+config *.node[*].appl.minClusterResidence 5s
+config *.node[*].appl.chHysteresis 0.12
+config *.node[*].appl.minLeadershipTime 6s
+config *.node[*].appl.chTrustThreshold 0.50
+config *.node[*].appl.corroborationThreshold 2
+config *.node[*].appl.eventExpiryWindow 60s
+config *.node[*].veinsmobility.x 0
+config *.node[*].veinsmobility.y 0
+config *.node[*].veinsmobility.z 0
+config *.node[*].veinsmobility.setHostSpeed false
+config *.coordinator.commRange 400m
+config *.coordinator.randomSeed 42
+
+vector 0 SIOVErlangenScenario.rsu[0].nic.phy80211p RadioState ETV
+vector 1 SIOVErlangenScenario.rsu[0].nic.phy80211p RadioChannel ETV
+vector 2 SIOVErlangenScenario.node[0].nic.phy80211p RadioState ETV
+vector 3 SIOVErlangenScenario.node[0].nic.phy80211p RadioChannel ETV
+vector 4 SIOVErlangenScenario.manager posx ETV
+vector 5 SIOVErlangenScenario.manager posy ETV
+vector 6 SIOVErlangenScenario.node[1].nic.phy80211p RadioState ETV
+vector 7 SIOVErlangenScenario.node[1].nic.phy80211p RadioChannel ETV
+vector 8 SIOVErlangenScenario.manager posx ETV
+vector 9 SIOVErlangenScenario.manager posy ETV
+vector 10 SIOVErlangenScenario.manager speed ETV
+vector 11 SIOVErlangenScenario.node[2].nic.phy80211p RadioState ETV
+vector 12 SIOVErlangenScenario.node[2].nic.phy80211p RadioChannel ETV
+vector 13 SIOVErlangenScenario.manager posx ETV
+vector 14 SIOVErlangenScenario.manager posy ETV
+vector 15 SIOVErlangenScenario.manager acceleration ETV
+vector 16 SIOVErlangenScenario.manager co2emission ETV
+vector 17 SIOVErlangenScenario.manager speed ETV
+vector 18 SIOVErlangenScenario.node[3].nic.phy80211p RadioState ETV
+vector 19 SIOVErlangenScenario.node[3].nic.phy80211p RadioChannel ETV
+vector 20 SIOVErlangenScenario.manager posx ETV
+vector 21 SIOVErlangenScenario.manager posy ETV
+vector 22 SIOVErlangenScenario.manager acceleration ETV
+vector 23 SIOVErlangenScenario.manager co2emission ETV
+vector 24 SIOVErlangenScenario.manager speed ETV
+vector 25 SIOVErlangenScenario.node[4].nic.phy80211p RadioState ETV
+vector 26 SIOVErlangenScenario.node[4].nic.phy80211p RadioChannel ETV
+vector 27 SIOVErlangenScenario.manager posx ETV
+vector 28 SIOVErlangenScenario.manager posy ETV
+vector 29 SIOVErlangenScenario.manager acceleration ETV
+vector 30 SIOVErlangenScenario.manager co2emission ETV
+vector 31 SIOVErlangenScenario.manager speed ETV
+vector 32 SIOVErlangenScenario.node[5].nic.phy80211p RadioState ETV
+vector 33 SIOVErlangenScenario.node[5].nic.phy80211p RadioChannel ETV
+vector 34 SIOVErlangenScenario.manager posx ETV
+vector 35 SIOVErlangenScenario.manager posy ETV
+vector 36 SIOVErlangenScenario.manager acceleration ETV
+vector 37 SIOVErlangenScenario.manager co2emission ETV
+vector 38 SIOVErlangenScenario.manager speed ETV
+vector 39 SIOVErlangenScenario.node[6].nic.phy80211p RadioState ETV
+vector 40 SIOVErlangenScenario.node[6].nic.phy80211p RadioChannel ETV
+vector 41 SIOVErlangenScenario.manager posx ETV
+vector 42 SIOVErlangenScenario.manager posy ETV
+vector 43 SIOVErlangenScenario.manager acceleration ETV
+vector 44 SIOVErlangenScenario.manager co2emission ETV
+vector 45 SIOVErlangenScenario.manager speed ETV
+vector 46 SIOVErlangenScenario.node[7].nic.phy80211p RadioState ETV
+vector 47 SIOVErlangenScenario.node[7].nic.phy80211p RadioChannel ETV
+vector 48 SIOVErlangenScenario.manager posx ETV
+vector 49 SIOVErlangenScenario.manager posy ETV
+vector 50 SIOVErlangenScenario.manager acceleration ETV
+vector 51 SIOVErlangenScenario.manager co2emission ETV
+vector 52 SIOVErlangenScenario.manager speed ETV
+vector 53 SIOVErlangenScenario.node[8].nic.phy80211p RadioState ETV
+vector 54 SIOVErlangenScenario.node[8].nic.phy80211p RadioChannel ETV
+vector 55 SIOVErlangenScenario.manager posx ETV
+vector 56 SIOVErlangenScenario.manager posy ETV
+vector 57 SIOVErlangenScenario.manager acceleration ETV
+vector 58 SIOVErlangenScenario.manager co2emission ETV
+vector 59 SIOVErlangenScenario.manager speed ETV
+vector 60 SIOVErlangenScenario.node[9].nic.phy80211p RadioState ETV
+vector 61 SIOVErlangenScenario.node[9].nic.phy80211p RadioChannel ETV
+vector 62 SIOVErlangenScenario.manager posx ETV
+vector 63 SIOVErlangenScenario.manager posy ETV
+vector 64 SIOVErlangenScenario.manager acceleration ETV
+vector 65 SIOVErlangenScenario.manager co2emission ETV
+vector 66 SIOVErlangenScenario.manager speed ETV
+vector 67 SIOVErlangenScenario.node[10].nic.phy80211p RadioState ETV
+vector 68 SIOVErlangenScenario.node[10].nic.phy80211p RadioChannel ETV
+vector 69 SIOVErlangenScenario.manager posx ETV
+vector 70 SIOVErlangenScenario.manager posy ETV
+vector 71 SIOVErlangenScenario.manager acceleration ETV
+vector 72 SIOVErlangenScenario.manager co2emission ETV
+vector 73 SIOVErlangenScenario.manager speed ETV
+vector 74 SIOVErlangenScenario.node[11].nic.phy80211p RadioState ETV
+vector 75 SIOVErlangenScenario.node[11].nic.phy80211p RadioChannel ETV
+vector 76 SIOVErlangenScenario.manager posx ETV
+vector 77 SIOVErlangenScenario.manager posy ETV
+vector 78 SIOVErlangenScenario.manager acceleration ETV
+vector 79 SIOVErlangenScenario.manager co2emission ETV
+vector 80 SIOVErlangenScenario.manager speed ETV
+vector 81 SIOVErlangenScenario.node[12].nic.phy80211p RadioState ETV
+vector 82 SIOVErlangenScenario.node[12].nic.phy80211p RadioChannel ETV
+vector 83 SIOVErlangenScenario.manager posx ETV
+vector 84 SIOVErlangenScenario.manager posy ETV
+vector 85 SIOVErlangenScenario.manager acceleration ETV
+vector 86 SIOVErlangenScenario.manager co2emission ETV
+vector 87 SIOVErlangenScenario.manager speed ETV
+vector 88 SIOVErlangenScenario.node[13].nic.phy80211p RadioState ETV
+vector 89 SIOVErlangenScenario.node[13].nic.phy80211p RadioChannel ETV
+vector 90 SIOVErlangenScenario.manager posx ETV
+vector 91 SIOVErlangenScenario.manager posy ETV
+vector 92 SIOVErlangenScenario.manager acceleration ETV
+vector 93 SIOVErlangenScenario.manager co2emission ETV
+vector 94 SIOVErlangenScenario.manager speed ETV
+vector 95 SIOVErlangenScenario.node[14].nic.phy80211p RadioState ETV
+vector 96 SIOVErlangenScenario.node[14].nic.phy80211p RadioChannel ETV
+vector 97 SIOVErlangenScenario.manager posx ETV
+vector 98 SIOVErlangenScenario.manager posy ETV
+vector 99 SIOVErlangenScenario.manager acceleration ETV
+vector 100 SIOVErlangenScenario.manager co2emission ETV
+vector 101 SIOVErlangenScenario.manager speed ETV
+vector 102 SIOVErlangenScenario.node[15].nic.phy80211p RadioState ETV
+vector 103 SIOVErlangenScenario.node[15].nic.phy80211p RadioChannel ETV
+vector 104 SIOVErlangenScenario.manager posx ETV
+vector 105 SIOVErlangenScenario.manager posy ETV
+vector 106 SIOVErlangenScenario.manager acceleration ETV
+vector 107 SIOVErlangenScenario.manager co2emission ETV
+vector 108 SIOVErlangenScenario.manager speed ETV
+vector 109 SIOVErlangenScenario.node[16].nic.phy80211p RadioState ETV
+vector 110 SIOVErlangenScenario.node[16].nic.phy80211p RadioChannel ETV
+vector 111 SIOVErlangenScenario.manager posx ETV
+vector 112 SIOVErlangenScenario.manager posy ETV
+vector 113 SIOVErlangenScenario.manager acceleration ETV
+vector 114 SIOVErlangenScenario.manager co2emission ETV
+vector 115 SIOVErlangenScenario.manager speed ETV
+vector 116 SIOVErlangenScenario.node[17].nic.phy80211p RadioState ETV
+vector 117 SIOVErlangenScenario.node[17].nic.phy80211p RadioChannel ETV
+vector 118 SIOVErlangenScenario.manager posx ETV
+vector 119 SIOVErlangenScenario.manager posy ETV
+vector 120 SIOVErlangenScenario.manager acceleration ETV
+vector 121 SIOVErlangenScenario.manager co2emission ETV
+vector 122 SIOVErlangenScenario.manager speed ETV
+vector 123 SIOVErlangenScenario.node[18].nic.phy80211p RadioState ETV
+vector 124 SIOVErlangenScenario.node[18].nic.phy80211p RadioChannel ETV
+vector 125 SIOVErlangenScenario.manager posx ETV
+vector 126 SIOVErlangenScenario.manager posy ETV
+vector 127 SIOVErlangenScenario.manager acceleration ETV
+vector 128 SIOVErlangenScenario.manager co2emission ETV
+vector 129 SIOVErlangenScenario.manager speed ETV
+vector 130 SIOVErlangenScenario.node[19].nic.phy80211p RadioState ETV
+vector 131 SIOVErlangenScenario.node[19].nic.phy80211p RadioChannel ETV
+vector 132 SIOVErlangenScenario.manager posx ETV
+vector 133 SIOVErlangenScenario.manager posy ETV
+vector 134 SIOVErlangenScenario.manager acceleration ETV
+vector 135 SIOVErlangenScenario.manager co2emission ETV
+vector 136 SIOVErlangenScenario.manager speed ETV
+vector 137 SIOVErlangenScenario.node[20].nic.phy80211p RadioState ETV
+vector 138 SIOVErlangenScenario.node[20].nic.phy80211p RadioChannel ETV
+vector 139 SIOVErlangenScenario.manager posx ETV
+vector 140 SIOVErlangenScenario.manager posy ETV
+vector 141 SIOVErlangenScenario.manager acceleration ETV
+vector 142 SIOVErlangenScenario.manager co2emission ETV
+vector 143 SIOVErlangenScenario.manager speed ETV
+vector 144 SIOVErlangenScenario.node[21].nic.phy80211p RadioState ETV
+vector 145 SIOVErlangenScenario.node[21].nic.phy80211p RadioChannel ETV
+vector 146 SIOVErlangenScenario.manager posx ETV
+vector 147 SIOVErlangenScenario.manager posy ETV
+vector 148 SIOVErlangenScenario.manager acceleration ETV
+vector 149 SIOVErlangenScenario.manager co2emission ETV
+vector 150 SIOVErlangenScenario.manager speed ETV
+vector 151 SIOVErlangenScenario.node[22].nic.phy80211p RadioState ETV
+vector 152 SIOVErlangenScenario.node[22].nic.phy80211p RadioChannel ETV
+vector 153 SIOVErlangenScenario.manager posx ETV
+vector 154 SIOVErlangenScenario.manager posy ETV
+vector 155 SIOVErlangenScenario.manager acceleration ETV
+vector 156 SIOVErlangenScenario.manager co2emission ETV
+vector 157 SIOVErlangenScenario.manager speed ETV
+vector 158 SIOVErlangenScenario.node[23].nic.phy80211p RadioState ETV
+vector 159 SIOVErlangenScenario.node[23].nic.phy80211p RadioChannel ETV
+vector 160 SIOVErlangenScenario.manager posx ETV
+vector 161 SIOVErlangenScenario.manager posy ETV
+vector 162 SIOVErlangenScenario.manager acceleration ETV
+vector 163 SIOVErlangenScenario.manager co2emission ETV
+vector 164 SIOVErlangenScenario.manager speed ETV
+vector 165 SIOVErlangenScenario.node[24].nic.phy80211p RadioState ETV
+vector 166 SIOVErlangenScenario.node[24].nic.phy80211p RadioChannel ETV
+vector 167 SIOVErlangenScenario.manager posx ETV
+vector 168 SIOVErlangenScenario.manager posy ETV
+vector 169 SIOVErlangenScenario.manager acceleration ETV
+vector 170 SIOVErlangenScenario.manager co2emission ETV
+vector 171 SIOVErlangenScenario.manager speed ETV
+vector 172 SIOVErlangenScenario.node[25].nic.phy80211p RadioState ETV
+vector 173 SIOVErlangenScenario.node[25].nic.phy80211p RadioChannel ETV
+vector 174 SIOVErlangenScenario.manager posx ETV
+vector 175 SIOVErlangenScenario.manager posy ETV
+vector 176 SIOVErlangenScenario.manager acceleration ETV
+vector 177 SIOVErlangenScenario.manager co2emission ETV
+vector 178 SIOVErlangenScenario.manager speed ETV
+vector 179 SIOVErlangenScenario.node[26].nic.phy80211p RadioState ETV
+vector 180 SIOVErlangenScenario.node[26].nic.phy80211p RadioChannel ETV
+vector 181 SIOVErlangenScenario.manager posx ETV
+vector 182 SIOVErlangenScenario.manager posy ETV
+vector 183 SIOVErlangenScenario.manager acceleration ETV
+vector 184 SIOVErlangenScenario.manager co2emission ETV
+vector 185 SIOVErlangenScenario.manager speed ETV
+vector 186 SIOVErlangenScenario.node[27].nic.phy80211p RadioState ETV
+vector 187 SIOVErlangenScenario.node[27].nic.phy80211p RadioChannel ETV
+vector 188 SIOVErlangenScenario.manager posx ETV
+vector 189 SIOVErlangenScenario.manager posy ETV
+vector 190 SIOVErlangenScenario.manager acceleration ETV
+vector 191 SIOVErlangenScenario.manager co2emission ETV
+vector 192 SIOVErlangenScenario.manager speed ETV
+vector 193 SIOVErlangenScenario.node[28].nic.phy80211p RadioState ETV
+vector 194 SIOVErlangenScenario.node[28].nic.phy80211p RadioChannel ETV
+vector 195 SIOVErlangenScenario.manager posx ETV
+vector 196 SIOVErlangenScenario.manager posy ETV
+vector 197 SIOVErlangenScenario.manager acceleration ETV
+vector 198 SIOVErlangenScenario.manager co2emission ETV
+vector 199 SIOVErlangenScenario.manager speed ETV
+vector 200 SIOVErlangenScenario.node[29].nic.phy80211p RadioState ETV
+vector 201 SIOVErlangenScenario.node[29].nic.phy80211p RadioChannel ETV
+vector 202 SIOVErlangenScenario.manager posx ETV
+vector 203 SIOVErlangenScenario.manager posy ETV
+vector 204 SIOVErlangenScenario.manager acceleration ETV
+vector 205 SIOVErlangenScenario.manager co2emission ETV
+vector 206 SIOVErlangenScenario.manager speed ETV
+vector 207 SIOVErlangenScenario.node[30].nic.phy80211p RadioState ETV
+vector 208 SIOVErlangenScenario.node[30].nic.phy80211p RadioChannel ETV
+vector 209 SIOVErlangenScenario.manager posx ETV
+vector 210 SIOVErlangenScenario.manager posy ETV
+vector 211 SIOVErlangenScenario.manager acceleration ETV
+vector 212 SIOVErlangenScenario.manager co2emission ETV
+vector 213 SIOVErlangenScenario.manager speed ETV
+vector 214 SIOVErlangenScenario.node[31].nic.phy80211p RadioState ETV
+vector 215 SIOVErlangenScenario.node[31].nic.phy80211p RadioChannel ETV
+vector 216 SIOVErlangenScenario.manager posx ETV
+vector 217 SIOVErlangenScenario.manager posy ETV
+vector 218 SIOVErlangenScenario.manager acceleration ETV
+vector 219 SIOVErlangenScenario.manager co2emission ETV
+vector 220 SIOVErlangenScenario.manager speed ETV
+vector 221 SIOVErlangenScenario.node[32].nic.phy80211p RadioState ETV
+vector 222 SIOVErlangenScenario.node[32].nic.phy80211p RadioChannel ETV
+vector 223 SIOVErlangenScenario.manager posx ETV
+vector 224 SIOVErlangenScenario.manager posy ETV
+vector 225 SIOVErlangenScenario.manager acceleration ETV
+vector 226 SIOVErlangenScenario.manager co2emission ETV
+vector 227 SIOVErlangenScenario.manager speed ETV
+vector 228 SIOVErlangenScenario.node[33].nic.phy80211p RadioState ETV
+vector 229 SIOVErlangenScenario.node[33].nic.phy80211p RadioChannel ETV
+vector 230 SIOVErlangenScenario.manager posx ETV
+vector 231 SIOVErlangenScenario.manager posy ETV
+vector 232 SIOVErlangenScenario.manager acceleration ETV
+vector 233 SIOVErlangenScenario.manager co2emission ETV
+vector 234 SIOVErlangenScenario.manager speed ETV
+vector 235 SIOVErlangenScenario.node[34].nic.phy80211p RadioState ETV
+vector 236 SIOVErlangenScenario.node[34].nic.phy80211p RadioChannel ETV
+vector 237 SIOVErlangenScenario.manager posx ETV
+vector 238 SIOVErlangenScenario.manager posy ETV
+vector 239 SIOVErlangenScenario.manager acceleration ETV
+vector 240 SIOVErlangenScenario.manager co2emission ETV
+vector 241 SIOVErlangenScenario.manager speed ETV
+vector 242 SIOVErlangenScenario.node[35].nic.phy80211p RadioState ETV
+vector 243 SIOVErlangenScenario.node[35].nic.phy80211p RadioChannel ETV
+vector 244 SIOVErlangenScenario.manager posx ETV
+vector 245 SIOVErlangenScenario.manager posy ETV
+vector 246 SIOVErlangenScenario.manager acceleration ETV
+vector 247 SIOVErlangenScenario.manager co2emission ETV
+vector 248 SIOVErlangenScenario.manager speed ETV
+vector 249 SIOVErlangenScenario.node[36].nic.phy80211p RadioState ETV
+vector 250 SIOVErlangenScenario.node[36].nic.phy80211p RadioChannel ETV
+vector 251 SIOVErlangenScenario.manager posx ETV
+vector 252 SIOVErlangenScenario.manager posy ETV
+vector 253 SIOVErlangenScenario.manager acceleration ETV
+vector 254 SIOVErlangenScenario.manager co2emission ETV
+vector 255 SIOVErlangenScenario.manager speed ETV
+vector 256 SIOVErlangenScenario.node[37].nic.phy80211p RadioState ETV
+vector 257 SIOVErlangenScenario.node[37].nic.phy80211p RadioChannel ETV
+vector 258 SIOVErlangenScenario.manager posx ETV
+vector 259 SIOVErlangenScenario.manager posy ETV
+vector 260 SIOVErlangenScenario.manager acceleration ETV
+vector 261 SIOVErlangenScenario.manager co2emission ETV
+vector 262 SIOVErlangenScenario.manager speed ETV
+vector 263 SIOVErlangenScenario.node[38].nic.phy80211p RadioState ETV
+vector 264 SIOVErlangenScenario.node[38].nic.phy80211p RadioChannel ETV
+vector 265 SIOVErlangenScenario.manager posx ETV
+vector 266 SIOVErlangenScenario.manager posy ETV
+vector 267 SIOVErlangenScenario.manager acceleration ETV
+vector 268 SIOVErlangenScenario.manager co2emission ETV
+vector 269 SIOVErlangenScenario.manager speed ETV
+vector 270 SIOVErlangenScenario.node[39].nic.phy80211p RadioState ETV
+vector 271 SIOVErlangenScenario.node[39].nic.phy80211p RadioChannel ETV
+vector 272 SIOVErlangenScenario.manager posx ETV
+vector 273 SIOVErlangenScenario.manager posy ETV
+vector 274 SIOVErlangenScenario.manager acceleration ETV
+vector 275 SIOVErlangenScenario.manager co2emission ETV
+vector 276 SIOVErlangenScenario.manager speed ETV
+vector 277 SIOVErlangenScenario.node[40].nic.phy80211p RadioState ETV
+vector 278 SIOVErlangenScenario.node[40].nic.phy80211p RadioChannel ETV
+vector 279 SIOVErlangenScenario.manager posx ETV
+vector 280 SIOVErlangenScenario.manager posy ETV
+vector 281 SIOVErlangenScenario.manager acceleration ETV
+vector 282 SIOVErlangenScenario.manager co2emission ETV
+vector 283 SIOVErlangenScenario.manager speed ETV
+vector 284 SIOVErlangenScenario.node[41].nic.phy80211p RadioState ETV
+vector 285 SIOVErlangenScenario.node[41].nic.phy80211p RadioChannel ETV
+vector 286 SIOVErlangenScenario.manager posx ETV
+vector 287 SIOVErlangenScenario.manager posy ETV
+vector 288 SIOVErlangenScenario.manager acceleration ETV
+vector 289 SIOVErlangenScenario.manager co2emission ETV
+vector 290 SIOVErlangenScenario.manager speed ETV
+vector 291 SIOVErlangenScenario.node[42].nic.phy80211p RadioState ETV
+vector 292 SIOVErlangenScenario.node[42].nic.phy80211p RadioChannel ETV
+vector 293 SIOVErlangenScenario.manager posx ETV
+vector 294 SIOVErlangenScenario.manager posy ETV
+vector 295 SIOVErlangenScenario.manager acceleration ETV
+vector 296 SIOVErlangenScenario.manager co2emission ETV
+vector 297 SIOVErlangenScenario.manager speed ETV
+vector 298 SIOVErlangenScenario.node[43].nic.phy80211p RadioState ETV
+vector 299 SIOVErlangenScenario.node[43].nic.phy80211p RadioChannel ETV
+vector 300 SIOVErlangenScenario.manager posx ETV
+vector 301 SIOVErlangenScenario.manager posy ETV
+vector 302 SIOVErlangenScenario.manager acceleration ETV
+vector 303 SIOVErlangenScenario.manager co2emission ETV
+vector 304 SIOVErlangenScenario.manager speed ETV
+vector 305 SIOVErlangenScenario.node[44].nic.phy80211p RadioState ETV
+vector 306 SIOVErlangenScenario.node[44].nic.phy80211p RadioChannel ETV
+vector 307 SIOVErlangenScenario.manager posx ETV
+vector 308 SIOVErlangenScenario.manager posy ETV
+vector 309 SIOVErlangenScenario.manager acceleration ETV
+vector 310 SIOVErlangenScenario.manager co2emission ETV
+vector 311 SIOVErlangenScenario.manager speed ETV
+vector 312 SIOVErlangenScenario.node[45].nic.phy80211p RadioState ETV
+vector 313 SIOVErlangenScenario.node[45].nic.phy80211p RadioChannel ETV
+vector 314 SIOVErlangenScenario.manager posx ETV
+vector 315 SIOVErlangenScenario.manager posy ETV
+vector 316 SIOVErlangenScenario.manager acceleration ETV
+vector 317 SIOVErlangenScenario.manager co2emission ETV
+vector 318 SIOVErlangenScenario.manager speed ETV
+vector 319 SIOVErlangenScenario.node[46].nic.phy80211p RadioState ETV
+vector 320 SIOVErlangenScenario.node[46].nic.phy80211p RadioChannel ETV
+vector 321 SIOVErlangenScenario.manager posx ETV
+vector 322 SIOVErlangenScenario.manager posy ETV
+vector 323 SIOVErlangenScenario.manager acceleration ETV
+vector 324 SIOVErlangenScenario.manager co2emission ETV
+vector 325 SIOVErlangenScenario.manager speed ETV
+vector 326 SIOVErlangenScenario.node[47].nic.phy80211p RadioState ETV
+vector 327 SIOVErlangenScenario.node[47].nic.phy80211p RadioChannel ETV
+vector 328 SIOVErlangenScenario.manager posx ETV
+vector 329 SIOVErlangenScenario.manager posy ETV
+vector 330 SIOVErlangenScenario.manager acceleration ETV
+vector 331 SIOVErlangenScenario.manager co2emission ETV
+vector 332 SIOVErlangenScenario.manager speed ETV
+vector 333 SIOVErlangenScenario.node[48].nic.phy80211p RadioState ETV
+vector 334 SIOVErlangenScenario.node[48].nic.phy80211p RadioChannel ETV
+vector 335 SIOVErlangenScenario.manager posx ETV
+vector 336 SIOVErlangenScenario.manager posy ETV
+vector 337 SIOVErlangenScenario.manager acceleration ETV
+vector 338 SIOVErlangenScenario.manager co2emission ETV
+vector 339 SIOVErlangenScenario.manager speed ETV
+vector 340 SIOVErlangenScenario.node[49].nic.phy80211p RadioState ETV
+vector 341 SIOVErlangenScenario.node[49].nic.phy80211p RadioChannel ETV
+vector 342 SIOVErlangenScenario.manager posx ETV
+vector 343 SIOVErlangenScenario.manager posy ETV
+vector 344 SIOVErlangenScenario.manager acceleration ETV
+vector 345 SIOVErlangenScenario.manager co2emission ETV
+vector 346 SIOVErlangenScenario.manager speed ETV
+vector 347 SIOVErlangenScenario.node[50].nic.phy80211p RadioState ETV
+vector 348 SIOVErlangenScenario.node[50].nic.phy80211p RadioChannel ETV
+vector 349 SIOVErlangenScenario.manager posx ETV
+vector 350 SIOVErlangenScenario.manager posy ETV
+vector 351 SIOVErlangenScenario.manager acceleration ETV
+vector 352 SIOVErlangenScenario.manager co2emission ETV
+vector 353 SIOVErlangenScenario.manager speed ETV
+vector 354 SIOVErlangenScenario.node[51].nic.phy80211p RadioState ETV
+vector 355 SIOVErlangenScenario.node[51].nic.phy80211p RadioChannel ETV
+vector 356 SIOVErlangenScenario.manager posx ETV
+vector 357 SIOVErlangenScenario.manager posy ETV
+vector 358 SIOVErlangenScenario.manager acceleration ETV
+vector 359 SIOVErlangenScenario.manager co2emission ETV
+vector 360 SIOVErlangenScenario.manager speed ETV
+vector 361 SIOVErlangenScenario.node[52].nic.phy80211p RadioState ETV
+vector 362 SIOVErlangenScenario.node[52].nic.phy80211p RadioChannel ETV
+vector 363 SIOVErlangenScenario.manager posx ETV
+vector 364 SIOVErlangenScenario.manager posy ETV
+vector 365 SIOVErlangenScenario.manager acceleration ETV
+vector 366 SIOVErlangenScenario.manager co2emission ETV
+vector 367 SIOVErlangenScenario.manager speed ETV
+vector 368 SIOVErlangenScenario.node[53].nic.phy80211p RadioState ETV
+vector 369 SIOVErlangenScenario.node[53].nic.phy80211p RadioChannel ETV
+vector 370 SIOVErlangenScenario.manager posx ETV
+vector 371 SIOVErlangenScenario.manager posy ETV
+vector 372 SIOVErlangenScenario.manager acceleration ETV
+vector 373 SIOVErlangenScenario.manager co2emission ETV
+vector 374 SIOVErlangenScenario.manager speed ETV
+vector 375 SIOVErlangenScenario.node[54].nic.phy80211p RadioState ETV
+vector 376 SIOVErlangenScenario.node[54].nic.phy80211p RadioChannel ETV
+vector 377 SIOVErlangenScenario.manager posx ETV
+vector 378 SIOVErlangenScenario.manager posy ETV
+vector 379 SIOVErlangenScenario.manager acceleration ETV
+vector 380 SIOVErlangenScenario.manager co2emission ETV
+vector 381 SIOVErlangenScenario.manager speed ETV
+vector 382 SIOVErlangenScenario.node[55].nic.phy80211p RadioState ETV
+vector 383 SIOVErlangenScenario.node[55].nic.phy80211p RadioChannel ETV
+vector 384 SIOVErlangenScenario.manager posx ETV
+vector 385 SIOVErlangenScenario.manager posy ETV
+vector 386 SIOVErlangenScenario.manager acceleration ETV
+vector 387 SIOVErlangenScenario.manager co2emission ETV
+vector 388 SIOVErlangenScenario.manager speed ETV
+vector 389 SIOVErlangenScenario.node[56].nic.phy80211p RadioState ETV
+vector 390 SIOVErlangenScenario.node[56].nic.phy80211p RadioChannel ETV
+vector 391 SIOVErlangenScenario.manager posx ETV
+vector 392 SIOVErlangenScenario.manager posy ETV
+vector 393 SIOVErlangenScenario.manager acceleration ETV
+vector 394 SIOVErlangenScenario.manager co2emission ETV
+vector 395 SIOVErlangenScenario.manager speed ETV
+vector 396 SIOVErlangenScenario.node[57].nic.phy80211p RadioState ETV
+vector 397 SIOVErlangenScenario.node[57].nic.phy80211p RadioChannel ETV
+vector 398 SIOVErlangenScenario.manager posx ETV
+vector 399 SIOVErlangenScenario.manager posy ETV
+vector 400 SIOVErlangenScenario.manager acceleration ETV
+vector 401 SIOVErlangenScenario.manager co2emission ETV
+vector 402 SIOVErlangenScenario.manager speed ETV
+vector 403 SIOVErlangenScenario.node[58].nic.phy80211p RadioState ETV
+vector 404 SIOVErlangenScenario.node[58].nic.phy80211p RadioChannel ETV
+vector 405 SIOVErlangenScenario.manager posx ETV
+vector 406 SIOVErlangenScenario.manager posy ETV
+vector 407 SIOVErlangenScenario.manager acceleration ETV
+vector 408 SIOVErlangenScenario.manager co2emission ETV
+vector 409 SIOVErlangenScenario.manager speed ETV
+vector 410 SIOVErlangenScenario.node[59].nic.phy80211p RadioState ETV
+vector 411 SIOVErlangenScenario.node[59].nic.phy80211p RadioChannel ETV
+vector 412 SIOVErlangenScenario.manager posx ETV
+vector 413 SIOVErlangenScenario.manager posy ETV
+vector 414 SIOVErlangenScenario.manager acceleration ETV
+vector 415 SIOVErlangenScenario.manager co2emission ETV
+vector 416 SIOVErlangenScenario.manager speed ETV
+vector 417 SIOVErlangenScenario.manager acceleration ETV
+vector 418 SIOVErlangenScenario.manager co2emission ETV
+vector 419 SIOVErlangenScenario.manager speed ETV
+vector 420 SIOVErlangenScenario.manager acceleration ETV
+vector 421 SIOVErlangenScenario.manager co2emission ETV
+

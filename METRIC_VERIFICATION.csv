@@ -1,0 +1,27 @@
+metric_category,run_or_scope,metric_name,reported_or_expected,verified_observed,status,evidence_source
+Simulation,All 10 runs,Coupled SUMO+OMNeT++ execution,10 runs,10 runs (sca+vec+fcd+summary+tripinfo+csvs),VERIFIED,results/runs/exp01..exp10/
+Simulation,All 10 runs,Loaded and inserted vehicles,60 / 60,60 / 60 (collisions=0 teleports=0),VERIFIED,results/runs/*/summary.xml
+Simulation,exp01..exp10,Vehicle ID consistency (SUMO vs OMNeT++),100% consistent,is_consistent=true (60/60 overlap),VERIFIED,data/processed/*/run_metadata.json
+Communication,exp01_normal_traffic,OMNeT++ generatedWSMs vs csv_tx,Exact match,23820 vs 23820 (SentPackets=23820),VERIFIED,exp01_normal_traffic-0.sca & messages.csv
+Communication,exp08_combined_scenario,OMNeT++ generatedWSMs vs csv_tx,Exact or RSU delta,24064 vs 24063 (1 RSU relay unlogged in csv),MINOR,SIOVRsuApp.cc#L15 & exp08_combined_scenario-0.sca
+Communication,exp03/exp04/exp08/exp10,All 9 SIOV message categories TX & RX,9 categories,9 TX and 9 RX categories present,VERIFIED,data/processed/exp08_combined_scenario/messages.csv
+Clustering,exp09_ch_failure,CH failure & recovery re-election,CH stops & replaced,Veh 44 CH_FAILED (75.06-119.06s) -> CH_TIMEOUT_OR_FAILURE elections,VERIFIED,data/processed/exp09_ch_failure/vehicles.csv & elections.csv
+Events,exp03_pothole_event,Physical SUMO pothole slowdown (4319352#1),Speed drop vs exp01,mean 4.506 m/s (98.65% <6 m/s) vs exp01 15.506 m/s (0% <6 m/s),VERIFIED,data/processed/exp03_pothole_event/fcd.csv
+Events,exp04_accident_event,Physical SUMO accident stop (30350450#1),Stopped vehicle + slowdown,Veh 9 stopped 55s; edge mean 9.106 m/s vs exp01 18.558 m/s,VERIFIED,data/processed/exp04_accident_event/fcd.csv
+Events,exp08_combined_scenario,Event verification states,PROVISIONAL/VERIFIED/REJECTED,6 VERIFIED & 10 REJECTED transitions logged,VERIFIED,data/processed/exp08_combined_scenario/events.csv
+Attacks,exp05..exp08 & exp10,All 6 attack types injected,6 types,FALSE_SPEED:1035 ON_OFF:480 FALSE_TRAFFIC_REC:194 FALSE_ACCIDENT:45 FALSE_POTHOLE:44 FALSE_ROAD_EVENT:32,VERIFIED,data/processed/*/attacks.csv
+Attacks,exp05_false_speed_attack,Actual vs reported speed separation,Separate fields,Malicious actual=13.388 vs reported=29.888 m/s; Benign 13.333==13.333,VERIFIED,data/processed/exp05_false_speed_attack/vehicles.csv
+Trust,exp06_on_off_attack,Trust degradation and recovery,Drop & recover,Veh 6 min=0.328 max=0.951; Veh 18 min=0.332 max=1.000,VERIFIED,data/processed/exp06_on_off_attack/trust.csv
+Trust Privacy,C++ & Python & Dashboard,Cross-cluster trust isolation,Strict privacy,0 cross-cluster leaks in C++/ClusterTrustManager; dashboard filters global CSV in-memory,VERIFIED_WITH_NUANCE,SIOVVehicleApp.cc & src/trust/engine.py#L86 & pages_impl.py#L105
+ML Split,ml_dataset.csv,Train/Test vehicle overlap,0 overlap,42 train vehs / 18 test vehs / overlap=0,VERIFIED,src/ml/detector.py#L193 & results/ml_metrics.json
+ML Split,ml_dataset.csv,Class distribution,Imbalanced real traces,Total 97732 (94857 benign / 2875 malicious = 2.942%),VERIFIED,data/processed/ml_dataset.csv
+ML Evaluation,Random Forest,Precision / Recall / F1 / FPR / ROC-AUC / PR-AUC,Evaluated on test split,Prec=0.5049 Rec=0.8031 F1=0.6200 FPR=0.0263 ROC=0.9578 PR=0.8216,VERIFIED,results/ml_metrics.json & models/random_forest.joblib
+ML Evaluation,Logistic Regression,Precision / Recall / F1 / FPR / ROC-AUC / PR-AUC,Evaluated on test split,Prec=0.9145 Rec=0.7979 F1=0.8522 FPR=0.0025 ROC=0.8964 PR=0.8067,VERIFIED,results/ml_metrics.json & models/logistic_regression.joblib
+ML Evaluation,Isolation Forest,Precision / Recall / F1 / FPR / ROC-AUC / PR-AUC,Evaluated on test split,Prec=0.1814 Rec=0.4000 F1=0.2496 FPR=0.0604 ROC=0.8342 PR=0.1615,VERIFIED,results/ml_metrics.json & models/isolation_forest.joblib
+ML Comparison,A_Trust_Only,Precision / Recall / F1 / FPR / Latency,Trust < 0.62,Prec=0.9479 Rec=0.3016 F1=0.4575 FPR=0.0006 Latency=38.429s,VERIFIED,results/ml_metrics.json
+ML Comparison,B_ML_Only,Precision / Recall / F1 / FPR / Latency,RF without trust cols,Prec=0.4071 Rec=0.8176 F1=0.5436 FPR=0.0398 Latency=13.625s,VERIFIED,results/ml_metrics.json
+ML Comparison,C_Combined_Trust_ML,Precision / Recall / F1 / FPR / Latency,Trust OR RF>=0.50,Prec=0.5016 Rec=0.8093 F1=0.6193 FPR=0.0269 Latency=13.125s,VERIFIED,results/ml_metrics.json & src/ml/detector.py#L260
+Audit Log,All 10 runs,SHA-256 hash-chain verification & tamper check,100% valid + tamper detected,10/10 valid (5131-5986 rows); tamper at row 10 detected immediately,VERIFIED,results/audit_verification.json & src/audit/hash_chain.py
+Dashboard,All 8 pages,AppTest render & privacy redaction,8/8 pages pass,ALL_8_PAGES_PRIVACY_VERIFIED (Outside Observer blocked on Page 4),VERIFIED,dashboard/app.py & dashboard/pages_impl.py
+Tests,pytest suite,Automated validation tests,All pass,10 passed in 15.33s,VERIFIED,tests/test_siov_framework.py
+Reproducibility,exp01 & exp08,Independent re-run row parity,Deterministic match,exp01: 119474==119474 msgs; exp08: 153281==153281 msgs & 34==34 events,VERIFIED,results/audit_repro/ vs results/runs/

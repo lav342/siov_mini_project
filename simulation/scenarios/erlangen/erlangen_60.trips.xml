@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-08 06:49:36.011768 by randomTrips.py v1_22_0+0000-0c6c47d68
+<configuration>
+    <net-file value="erlangen.net.xml"/>
+    <output-trip-file value="erlangen_60.trips.xml"/>
+    <route-file value="erlangen_60.rou.xml"/>
+    <fringe-factor value="2"/>
+    <min-distance value="1200.0"/>
+    <validate value="True"/>
+    <end value="60.0"/>
+    <period value="1.0"/>
+</configuration>
+-->
+
+<!-- generated on 2026-12-08 06:49:35 by Eclipse SUMO duarouter Version 1.22.0
+<duarouterConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="erlangen.net.xml"/>
+        <route-files value="erlangen_60.trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="erlangen_60.trips.xml.tmp"/>
+        <alternatives-output value="NUL"/>
+        <write-trips value="true"/>
+    </output>
+
+    <time>
+        <begin value="0.0"/>
+        <end value="60.0"/>
+    </time>
+
+    <report>
+        <no-warnings value="true"/>
+        <ignore-errors value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</duarouterConfiguration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <trip id="0" depart="0.00" from="31241835#0" to="-125685391"/>
+    <trip id="1" depart="1.00" from="-94344940#2" to="-15259223"/>
+    <trip id="2" depart="2.00" from="-126606716" to="-31720632#0"/>
+    <trip id="3" depart="3.00" from="-37591481" to="3013106#1"/>
+    <trip id="4" depart="4.00" from="4006687" to="31982182#1"/>
+    <trip id="5" depart="5.00" from="4006703#0" to="30350450#0"/>
+    <trip id="6" depart="6.00" from="4006724#0" to="29900565#1"/>
+    <trip id="7" depart="7.00" from="-31720632#1" to="33174302#0"/>
+    <trip id="8" depart="8.00" from="-31401017#2" to="-4006726#0"/>
+    <trip id="9" depart="9.00" from="85355912" to="31241848"/>
+    <trip id="10" depart="10.00" from="29900561#0" to="31720632#1"/>
+    <trip id="11" depart="11.00" from="-3998612#1" to="-15259223"/>
+    <trip id="12" depart="12.00" from="-4006693#1" to="-3998615#1"/>
+    <trip id="13" depart="13.00" from="4006725#1" to="-4006688#0"/>
+    <trip id="14" depart="14.00" from="4319352#1" to="10425128#1"/>
+    <trip id="15" depart="15.00" from="-5558" to="-32282774"/>
+    <trip id="16" depart="16.00" from="94344941" to="23605595"/>
+    <trip id="17" depart="17.00" from="8402997" to="4006703#1"/>
+    <trip id="18" depart="18.00" from="-4006668" to="31241851#0"/>
+    <trip id="19" depart="19.00" from="-31241816#1" to="-8402998#0"/>
+    <trip id="20" depart="20.00" from="23570844#1" to="-31241855#1"/>
+    <trip id="21" depart="21.00" from="-4006688#1" to="31241848"/>
+    <trip id="22" depart="22.00" from="4006726#1" to="4006690"/>
+    <trip id="23" depart="23.00" from="15259223" to="28631632"/>
+    <trip id="24" depart="24.00" from="-4006668" to="4006726#0"/>
+    <trip id="25" depart="25.00" from="-94344940#2" to="-32270593"/>
+    <trip id="26" depart="26.00" from="28269598" to="33174302#0"/>
+    <trip id="27" depart="27.00" from="10425130" to="23805514#1"/>
+    <trip id="28" depart="28.00" from="-31241835#1" to="-32302591#0"/>
+    <trip id="29" depart="29.00" from="-29900564#0" to="31241834#1"/>
+    <trip id="30" depart="30.00" from="-3013106#0" to="-8402997"/>
+    <trip id="31" depart="31.00" from="32611578" to="31401017#1"/>
+    <trip id="32" depart="32.00" from="4006724#0" to="-35842306#1"/>
+    <trip id="33" depart="33.00" from="10573414#0" to="4006705#1"/>
+    <trip id="34" depart="34.00" from="28613734" to="-23570844#1"/>
+    <trip id="35" depart="35.00" from="4006703#0" to="-31241853#0"/>
+    <trip id="36" depart="36.00" from="23350929" to="-32270595"/>
+    <trip id="37" depart="37.00" from="113939244#0" to="-54105725"/>
+    <trip id="38" depart="38.00" from="28269601" to="3998612#1"/>
+    <trip id="39" depart="39.00" from="-28613727#0" to="29900567"/>
+    <trip id="40" depart="40.00" from="23570844#2" to="4006702#0"/>
+    <trip id="41" depart="41.00" from="3013109" to="31401017#1"/>
+    <trip id="42" depart="42.00" from="25210699" to="4797871"/>
+    <trip id="43" depart="43.00" from="31255203#1" to="-4006674#3"/>
+    <trip id="44" depart="44.00" from="-4006693#2" to="3998613#0"/>
+    <trip id="45" depart="45.00" from="9643180" to="94344941"/>
+    <trip id="46" depart="46.00" from="-4099309" to="-31241848"/>
+    <trip id="47" depart="47.00" from="31241851#2" to="-10425128#0"/>
+    <trip id="48" depart="48.00" from="-31241851#2" to="-29900565#2"/>
+    <trip id="49" depart="49.00" from="23350930" to="41973977"/>
+    <trip id="50" depart="50.00" from="-10425128#0" to="3998643#2"/>
+    <trip id="51" depart="51.00" from="4006674#4" to="4006703#1"/>
+    <trip id="52" depart="52.00" from="-8402998#0" to="31241816#0"/>
+    <trip id="53" depart="53.00" from="4006724#0" to="8403001"/>
+    <trip id="54" depart="54.00" from="-113939241" to="35842306#1"/>
+    <trip id="55" depart="55.00" from="4006683" to="4006705#2"/>
+    <trip id="56" depart="56.00" from="4006688#1" to="-3998615#0"/>
+    <trip id="57" depart="57.00" from="4006725#0" to="4006702#2"/>
+    <trip id="58" depart="58.00" from="113939244#2" to="-4006682"/>
+    <trip id="59" depart="59.00" from="31241835#1" to="-4392769"/>
+</routes>

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/opp_env/vanet-workspace/veins-5.3.1/bin/veins_launchd", line 685, in <module>
+    main()
+    ~~~~^^
+  File "/home/opp_env/vanet-workspace/veins-5.3.1/bin/veins_launchd", line 680, in main
+    wait_for_connections(options.command, options.shlex, options.port, options.bind, options.daemonize, options.kill, options.pidfile, options.keep_temp)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/opp_env/vanet-workspace/veins-5.3.1/bin/veins_launchd", line 551, in wait_for_connections
+    listener.bind((bind_address, sumo_port))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 98] Address already in use

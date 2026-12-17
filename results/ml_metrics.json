@@ -1,0 +1,161 @@
+{
+  "split_info": {
+    "train_rows": 67923,
+    "test_rows": 29809,
+    "train_vehicles": 42,
+    "test_vehicles": 18,
+    "vehicle_overlap": 0,
+    "train_malicious_rows": 1910,
+    "test_malicious_rows": 965
+  },
+  "models": {
+    "Random Forest": {
+      "accuracy": 0.9681,
+      "precision": 0.5049,
+      "recall": 0.8031,
+      "f1_score": 0.62,
+      "false_positive_rate": 0.0263,
+      "confusion_matrix": [
+        [
+          28084,
+          760
+        ],
+        [
+          190,
+          775
+        ]
+      ],
+      "tn": 28084,
+      "fp": 760,
+      "fn": 190,
+      "tp": 775,
+      "detection_latency_s": 13.125
+    },
+    "Logistic Regression": {
+      "accuracy": 0.991,
+      "precision": 0.9145,
+      "recall": 0.7979,
+      "f1_score": 0.8522,
+      "false_positive_rate": 0.0025,
+      "confusion_matrix": [
+        [
+          28772,
+          72
+        ],
+        [
+          195,
+          770
+        ]
+      ],
+      "tn": 28772,
+      "fp": 72,
+      "fn": 195,
+      "tp": 770,
+      "detection_latency_s": 9.286
+    },
+    "Isolation Forest": {
+      "accuracy": 0.9221,
+      "precision": 0.1814,
+      "recall": 0.4,
+      "f1_score": 0.2496,
+      "false_positive_rate": 0.0604,
+      "confusion_matrix": [
+        [
+          27102,
+          1742
+        ],
+        [
+          579,
+          386
+        ]
+      ],
+      "tn": 27102,
+      "fp": 1742,
+      "fn": 579,
+      "tp": 386,
+      "detection_latency_s": 27.571
+    }
+  },
+  "comparison": {
+    "A_Trust_Only": {
+      "accuracy": 0.9769,
+      "precision": 0.9479,
+      "recall": 0.3016,
+      "f1_score": 0.4575,
+      "false_positive_rate": 0.0006,
+      "confusion_matrix": [
+        [
+          28828,
+          16
+        ],
+        [
+          674,
+          291
+        ]
+      ],
+      "tn": 28828,
+      "fp": 16,
+      "fn": 674,
+      "tp": 291,
+      "detection_latency_s": 38.429
+    },
+    "B_ML_Only": {
+      "accuracy": 0.9556,
+      "precision": 0.4071,
+      "recall": 0.8176,
+      "f1_score": 0.5436,
+      "false_positive_rate": 0.0398,
+      "confusion_matrix": [
+        [
+          27695,
+          1149
+        ],
+        [
+          176,
+          789
+        ]
+      ],
+      "tn": 27695,
+      "fp": 1149,
+      "fn": 176,
+      "tp": 789,
+      "detection_latency_s": 13.625
+    },
+    "C_Combined_Trust_ML": {
+      "accuracy": 0.9678,
+      "precision": 0.5016,
+      "recall": 0.8093,
+      "f1_score": 0.6193,
+      "false_positive_rate": 0.0269,
+      "confusion_matrix": [
+        [
+          28068,
+          776
+        ],
+        [
+          184,
+          781
+        ]
+      ],
+      "tn": 28068,
+      "fp": 776,
+      "fn": 184,
+      "tp": 781,
+      "detection_latency_s": 13.125
+    }
+  },
+  "feature_importance": {
+    "speed_deviation": 0.2122,
+    "event_report_consistency": 0.2074,
+    "reported_speed": 0.0976,
+    "indirect_trust": 0.0851,
+    "packet_delivery_ratio": 0.0846,
+    "message_frequency": 0.0804,
+    "direct_trust": 0.0645,
+    "dynamic_trust": 0.0592,
+    "message_consistency": 0.0585,
+    "actual_speed": 0.0452,
+    "behaviour_change": 0.0029,
+    "comm_reliability": 0.0025
+  }
+}

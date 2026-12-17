@@ -1,0 +1,132 @@
+OMNeT++ Discrete Event Simulation  (C) 1992-2025 Andras Varga, OpenSim Ltd.
+Version: 6.3.0, build: 251110-bb3d6a4731, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Qtenv...
+
+Loading NED files from /home/opp_env/vanet-workspace/veins-5.3.1/src/veins:  44
+Loading NED files from /c/Users/dalav/siov-research/simulation/src:  4
+Loading NED files from /c/Users/dalav/siov-research/simulation/scenarios/erlangen:  1
+
+Loading images from '/home/opp_env/vanet-workspace/veins-5.3.1/images': *: 0  veins/*: 0  veins/node/*: 45  veins/sign/*: 5 
+Loading images from '/home/opp_env/vanet-workspace/omnetpp-6.3.0/images': *: 0  abstract/*: 90  background/*: 4  block/*: 325  device/*: 195  logo/*: 3  maps/*: 9  misc/*: 70  msg/*: 55  old/*: 111  status/*: 28 
+Loading images from '/home/opp_env/vanet-workspace/inet-4.6.0/images': *: 0  3d/*: 0  background/*: 2  block/*: 6  misc/*: 229  showcases/*: 9 
+Loading images from '/home/opp_env/vanet-workspace/veins-5.3.1/images': *: 0  veins/*: 0  veins/node/*: 45  veins/sign/*: 5 
+Loading images from '/home/opp_env/vanet-workspace/inet-4.6.0/images': *: 0  3d/*: 0  background/*: 2  block/*: 6  misc/*: 229  showcases/*: 9 
+
+Stack trace (most recent call last):
+#31   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Core.so.6.9.0", at 0x7ffff58c42c6, in postEventSourceDispatch(_GSource*, int (*)(void*), void*)
+#30   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Core.so.6.9.0", at 0x7ffff55b63e3, in QCoreApplicationPrivate::sendPostedEvents(QObject*, int, QThreadData*)
+#29   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Core.so.6.9.0", at 0x7ffff55b2697, in QCoreApplication::notifyInternal2(QObject*, QEvent*)
+#28   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4ba1ba9, in QApplicationPrivate::notify_helper(QObject*, QEvent*)
+#27   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Core.so.6.9.0", at 0x7ffff560dd96, in QObject::event(QEvent*)
+#26   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Gui.so.6.9.0", at 0x7ffff5e6d08e, in QWindowSystemInterface::flushWindowSystemEvents(QFlags<QEventLoop::ProcessEventsFlag>)
+#25   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Gui.so.6.9.0", at 0x7ffff5e6ce63, in QWindowSystemInterface::sendWindowSystemEvents(QFlags<QEventLoop::ProcessEventsFlag>)
+#24   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Gui.so.6.9.0", at 0x7ffff5e00478, in QGuiApplicationPrivate::processMouseEvent(QWindowSystemInterfacePrivate::MouseEvent*)
+#23   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Core.so.6.9.0", at 0x7ffff55b2697, in QCoreApplication::notifyInternal2(QObject*, QEvent*)
+#22   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4ba1ba9, in QApplicationPrivate::notify_helper(QObject*, QEvent*)
+#21   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4c21447, in QWidgetWindow::event(QEvent*)
+#20   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4c1eb4a, in QWidgetWindow::handleMouseEvent(QMouseEvent*)
+#19   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4baa98d, in QApplicationPrivate::sendMouseEvent(QWidget*, QMouseEvent*, QWidget*, QWidget*, QWidget**, QPointer<QWidget>&, bool, bool)
+#18   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Core.so.6.9.0", at 0x7ffff55b2697, in QCoreApplication::notifyInternal2(QObject*, QEvent*)
+#17   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4bac288, in QApplication::notify(QObject*, QEvent*)
+#16   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4ba1ba9, in QApplicationPrivate::notify_helper(QObject*, QEvent*)
+#15   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4c09ce7, in QWidget::event(QEvent*)
+#14   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4e2342a, in QToolButton::mouseReleaseEvent(QMouseEvent*)
+#13   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4ce9d41, in QAbstractButton::mouseReleaseEvent(QMouseEvent*)
+#12   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Widgets.so.6.9.0", at 0x7ffff4ce9bd1, in QAbstractButtonPrivate::click()
+#11   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Gui.so.6.9.0", at 0x7ffff6299748, in QAction::activate(QAction::ActionEvent)
+#10   Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Gui.so.6.9.0", at 0x7ffff6296525, in QAction::triggered(bool)
+#9    Object "/nix/store/8qs879yx84gng0yljdybwi4fbbgg3dyy-qtbase-6.9.0/lib/libQt6Core.so.6.9.0", at 0x7ffff561c9de, in void doActivate<false>(QObject*, int, void**)
+#8    Source "/home/opp_env/vanet-workspace/omnetpp-6.3.0/src/qtenv/moc_mainwindow.cpp", line 360, in omnetpp::qtenv::MainWindow::qt_metacall(QMetaObject::Call, int, void**) [0x7ffff7ce5fac]
+        357:         return _id;
+        358:     if (_c == QMetaObject::InvokeMetaMethod) {
+        359:         if (_id < 57)
+      > 360:             qt_static_metacall(this, _c, _id, _a);
+        361:         _id -= 57;
+        362:     }
+        363:     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+#7    Source "/home/opp_env/vanet-workspace/omnetpp-6.3.0/src/qtenv/mainwindow.cc", line 566, in runSimulation [0x7ffff7c443fe]
+        563:             return;
+        564:         }
+        565:         setGuiForRunmode(runMode);
+      > 566:         env->runSimulation(runMode);
+        567:         setGuiForRunmode(RUNMODE_NOT_RUNNING);
+        568:         closeStopDialog();
+        569:     }
+#6    Source "/home/opp_env/vanet-workspace/omnetpp-6.3.0/src/qtenv/qtenv.cc", line 872, in __throw_out_of_range_fmt [0x7ffff7cb7567]
+        869:             if (runMode == RUNMODE_EXPRESS)
+        870:                 cont = doRunSimulationExpress();
+        871:             else
+      > 872:                 cont = doRunSimulation();
+        873:         }
+        874:         if (runMode != RUNMODE_NORMAL) { // in NORMAL mode, doRunSimulation() already calls refreshDisplay() after each event
+        875:             if (runMode != RUNMODE_FAST)
+#5    Source "/home/opp_env/vanet-workspace/omnetpp-6.3.0/src/qtenv/qtenv.cc", line 1031, in doRunSimulation [0x7ffff7cb7da5]
+       1028:         doNextEventInStep = false;
+       1029: 
+       1030:         // do a simulation step
+      >1031:         sim->executeEvent(event);
+       1032: 
+       1033:         inspectorsFresh = false;
+       1034:         pausePointNumber = 0;
+#4    Source "/home/opp_env/vanet-workspace/omnetpp-6.3.0/src/sim/csimulation.cc", line 698, in opp_typename [0x7ffff76dec41]
+        695:     try {
+        696:         if (!event->isMessage())
+        697:             DEBUG_TRAP_IF_REQUESTED;  // ABOUT TO PROCESS THE EVENT YOU REQUESTED TO DEBUG -- SELECT "STEP INTO" IN YOUR DEBUGGER
+      > 698:         event->execute();
+        699:     }
+        700:     catch (cDeleteModuleException& e) {
+        701:         setGlobalContext();
+#3    Source "/home/opp_env/vanet-workspace/veins-5.3.1/src/veins/modules/mobility/traci/TraCIScenarioManager.cc", line 647, in executeOneTimestep [0x7ffff17fdf4d]
+        644:     emit(traciTimestepBeginSignal, targetTime);
+        645: 
+        646:     if (isConnected()) {
+      > 647:         TraCIBuffer buf = connection->query(CMD_SIMSTEP2, TraCIBuffer() << targetTime);
+        648: 
+        649:         uint32_t count;
+        650:         buf >> count;
+#2    Source "/home/opp_env/vanet-workspace/veins-5.3.1/src/veins/modules/mobility/traci/TraCIConnection.cc", line 157, in query [0x7ffff17f3732]
+        154: {
+        155:     sendMessage(makeTraCICommand(commandId, buf));
+        156: 
+      > 157:     TraCIBuffer obuf(receiveMessage());
+        158:     uint8_t cmdLength;
+        159:     obuf >> cmdLength;
+        160:     uint8_t commandResp;
+#1    Source "/home/opp_env/vanet-workspace/veins-5.3.1/src/veins/modules/mobility/traci/TraCIConnection.cc", line 193, in receiveMessage [0x7ffff17f41cb]
+        190:                 bytesRead += receivedBytes;
+        191:             }
+        192:             else if (receivedBytes == 0) {
+      > 193:                 throw cRuntimeError("Connection to TraCI server closed unexpectedly. Check your server's log");
+        194:             }
+        195:             else {
+        196:                 if (sock_errno() == EINTR) continue;
+#0  | Source "", line 205, in ~basic_string
+    | Source "/nix/store/9ds850ifd4jwcccpp3v14818kk74ldf2-gcc-14.2.1.20250322/include/c++/14.2.1.20250322/bits/basic_string.h", line 809, in _M_dispose
+    |   807:       _GLIBCXX20_CONSTEXPR
+    |   808:       ~basic_string()
+    | > 809:       { _M_dispose(); }
+    |   810: 
+    |   811:       /**
+    | Source "/nix/store/9ds850ifd4jwcccpp3v14818kk74ldf2-gcc-14.2.1.20250322/include/c++/14.2.1.20250322/bits/basic_string.h", line 287, in _M_is_local
+    |   285:       _M_dispose()
+    |   286:       {
+    | > 287: 	if (!_M_is_local())
+    |   288: 	  _M_destroy(_M_allocated_capacity);
+    |   289:       }
+    | Source "/nix/store/9ds850ifd4jwcccpp3v14818kk74ldf2-gcc-14.2.1.20250322/include/c++/14.2.1.20250322/bits/basic_string.h", line 269, in _M_data
+    |   267:       _M_is_local() const
+    |   268:       {
+    | > 269: 	if (_M_data() == _M_local_data())
+    |   270: 	  {
+    |   271: 	    if (_M_string_length > _S_local_capacity)
+      Source "/nix/store/9ds850ifd4jwcccpp3v14818kk74ldf2-gcc-14.2.1.20250322/include/c++/14.2.1.20250322/bits/basic_string.h", line 228, in cRuntimeError [0x7ffff7687bb2]
+        225:       _GLIBCXX20_CONSTEXPR
+        226:       pointer
+        227:       _M_data() const
+      > 228:       { return _M_dataplus._M_p; }
+        229: 
+        230:       _GLIBCXX20_CONSTEXPR
+        231:       pointer
+Trace/breakpoint trap (Signal sent by the kernel 0 0)

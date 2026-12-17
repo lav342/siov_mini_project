@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-08 08:59:54 by Eclipse SUMO sumo Version 1.22.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="erlangen.net.xml"/>
+        <route-files value="erlangen_60_s101.rou.xml"/>
+        <additional-files value="erlangen.poly.xml"/>
+    </input>
+
+    <output>
+        <fcd-output value="/c/Users/dalav/siov-research/results/runs/exp18_s101_combined/fcd.xml"/>
+        <fcd-output.geo value="false"/>
+        <summary-output value="/c/Users/dalav/siov-research/results/runs/exp18_s101_combined/summary.xml"/>
+        <tripinfo-output value="/c/Users/dalav/siov-research/results/runs/exp18_s101_combined/tripinfo.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="200"/>
+        <step-length value="0.1"/>
+    </time>
+
+    <report>
+        <xml-validation value="never"/>
+        <xml-validation.net value="never"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="44301"/>
+    </traci_server>
+
+    <random_number>
+        <random value="false"/>
+        <seed value="0"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="1" depart="1.00" departLane="-35842306#0_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="98.00" arrivalLane="-32282774_0" arrivalPos="326.32" arrivalSpeed="14.46" duration="97.00" routeLength="1310.70" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="6.91" rerouteNo="0" devices="tripinfo_1 fcd_1" vType="DEFAULT_VEHTYPE" speedFactor="1.05" vaporized=""/>
+    <tripinfo id="32" depart="32.00" departLane="44069041#0_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="106.70" arrivalLane="4047241_0" arrivalPos="370.93" arrivalSpeed="18.71" duration="74.70" routeLength="1381.60" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="6.84" rerouteNo="0" devices="tripinfo_32 fcd_32" vType="DEFAULT_VEHTYPE" speedFactor="0.84" vaporized=""/>
+    <tripinfo id="18" depart="18.00" departLane="32271499_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="154.70" arrivalLane="5445204#1_0" arrivalPos="40.17" arrivalSpeed="15.28" duration="136.70" routeLength="2694.22" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="9.40" rerouteNo="0" devices="tripinfo_18 fcd_18" vType="DEFAULT_VEHTYPE" speedFactor="1.11" vaporized=""/>
+    <tripinfo id="23" depart="23.00" departLane="32282774_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="159.10" arrivalLane="-4900739#2_0" arrivalPos="14.94" arrivalSpeed="10.30" duration="136.10" routeLength="1377.36" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="5.05" rerouteNo="0" devices="tripinfo_23 fcd_23" vType="DEFAULT_VEHTYPE" speedFactor="0.75" vaporized=""/>
+    <tripinfo id="21" depart="21.00" departLane="3998612#1_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="169.10" arrivalLane="4006702#2_0" arrivalPos="326.51" arrivalSpeed="12.23" duration="148.10" routeLength="1369.65" waitingTime="6.10" waitingCount="1" stopTime="0.00" timeLoss="17.16" rerouteNo="0" devices="tripinfo_21 fcd_21" vType="DEFAULT_VEHTYPE@21" speedFactor="0.89" vaporized=""/>
+    <tripinfo id="14" depart="14.00" departLane="-29900561#0_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="196.50" arrivalLane="-31241835#0_0" arrivalPos="51.15" arrivalSpeed="15.00" duration="182.50" routeLength="2248.34" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="11.63" rerouteNo="0" devices="tripinfo_14 fcd_14" vType="DEFAULT_VEHTYPE@14" speedFactor="1.04" vaporized=""/>
+    <tripinfo id="55" depart="55.00" departLane="-31353573#1_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="198.00" arrivalLane="-5445204#1_0" arrivalPos="40.30" arrivalSpeed="15.13" duration="143.00" routeLength="2644.50" waitingTime="3.70" waitingCount="1" stopTime="0.00" timeLoss="17.29" rerouteNo="0" devices="tripinfo_55 fcd_55" vType="DEFAULT_VEHTYPE" speedFactor="1.09" vaporized=""/>
+</tripinfos>

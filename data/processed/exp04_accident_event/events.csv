@@ -1,0 +1,5 @@
+run_id,timestamp,event_id,event_type,road_edge,pos_x,pos_y,sumo_x,sumo_y,severity,reporter_id,cluster_id,state,corroborating_count,unique_reporters,expiry_time,evidence_summary,lat,lon
+exp04_accident_event,62.081,ACCIDENT_30350450,ACCIDENT,4319352#1,912.077,1323.938,645352.167,5493497.042,3,16,CL_1,PROVISIONAL,1,16,110.212,physical_stopped_vehicle_congestion,49.57658452679403,11.01062109484913
+exp04_accident_event,67.073,ACCIDENT_30350450,ACCIDENT,4319352#1,912.077,1323.938,645352.167,5493497.042,3,16,CL_1,VERIFIED,2,0;16,110.212,unique_reporters=2;weighted_support=1.88453,49.57658452679403,11.01062109484913
+exp04_accident_event,104.088,ACCIDENT_30350450,ACCIDENT,30350450#1,912.077,1323.938,645352.167,5493497.042,3,18,CL_2,PROVISIONAL,1,18,119.088,physical_stopped_vehicle_congestion,49.57658452679403,11.01062109484913
+exp04_accident_event,106.107,ACCIDENT_30350450,ACCIDENT,30350450#1,912.077,1323.938,645352.167,5493497.042,3,18,CL_2,VERIFIED,3,18;36;43,119.088,unique_reporters=3;weighted_support=2.83616,49.57658452679403,11.01062109484913
